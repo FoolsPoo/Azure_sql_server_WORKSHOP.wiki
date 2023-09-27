@@ -29,7 +29,7 @@ WINDOW หากใช้ power shell
 docker run --cap-add SYS_PTRACE -e "ACCEPT_EULA=1" -e "MSSQL_SA_PASSWORD=yourStrong(!)Password" -p 1433:1433 --name azuresqledge -d mcr.microsoft.com/azure-sql-edge
 ```
 
-โดยรหัสผ่านต้องตั้งให้ผ่านเหณฑ์ ไม่งั้นจะไม่สามารถรันได้
+โดยรหัสผ่านต้องตั้งให้ผ่านเกณฑ์ ไม่งั้นจะไม่สามารถรันได้
 
 3.เปิดดาต้าเบสบน Azure Data Studio
 
